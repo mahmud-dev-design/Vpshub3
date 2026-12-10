@@ -1,10 +1,10 @@
 # PRIME VPS HUB - private configuration
 # Fill these values before deployment. Keep this file private.
-BOT_TOKEN = "PASTE_TELEGRAM_BOT_TOKEN_HERE"
-ADMIN_ID = 123456789  # Your Telegram numeric user ID
+BOT_TOKEN = "9298730710:AAGJdDjDyyq-i6imgUgo_BnUuofmis7csBg"
+ADMIN_ID = 8750144020  # Your Telegram numeric user ID
 
 BOT_NAME = "PRIME VPS HUB"
-SUPPORT_USERNAME = "@your_support_username"
+SUPPORT_USERNAME = "@HASAN_BHAI_HB"
 FORCE_JOIN_CHANNEL = ""  # Example: "@your_channel"; leave "" to disable
 
 REFERRAL_REWARD_BDT = 2
